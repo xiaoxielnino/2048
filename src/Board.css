@@ -1,0 +1,32 @@
+.board {
+  position: relative;
+  background: #bbada0;
+  border-radius: 12px;
+  padding: 0;
+  box-shadow: 
+    0 10px 40px rgba(0, 0, 0, 0.15),
+    0 0 0 4px rgba(187, 173, 160, 0.3);
+  touch-action: none;
+}
+
+.board-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.cell {
+  position: absolute;
+  background: rgba(238, 228, 218, 0.35);
+  border-radius: 8px;
+}
+
+.tiles-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
