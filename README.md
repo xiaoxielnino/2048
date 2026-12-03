@@ -41,6 +41,16 @@ npm run build
 
 构建产物将输出到 `dist` 目录，可以部署到任何静态文件服务器。
 
+## GitHub Pages 部署
+
+本项目已配置 GitHub Actions 自动部署到 GitHub Pages。要启用部署：
+
+1. 进入仓库的 **Settings** > **Pages**
+2. 在 **Source** 下选择 **GitHub Actions**
+3. 保存后，每次推送到 `main` 分支都会自动部署
+
+部署完成后，游戏将可在 https://xiaoxielnino.github.io/2048/ 访问。
+
 ## 游戏规则
 
 1. 使用 **方向键** 或 **滑动屏幕** 移动所有方块
